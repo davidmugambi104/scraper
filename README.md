@@ -56,3 +56,4 @@ The scraper was run successfully and produced:
 
 - The codebase is organized for reuse and extension (new sites/parsers can be added with minimal refactoring).
 - In this environment, using a local virtual environment (`.venv`) is recommended for dependency reliability.
+# scraper
