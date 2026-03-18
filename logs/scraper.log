@@ -1,0 +1,5 @@
+2026-03-18 21:35:53,317 | INFO | job_scraper | Starting scraper
+2026-03-18 21:35:53,318 | INFO | job_scraper | Scraping page: https://realpython.github.io/fake-jobs/
+2026-03-18 21:35:53,968 | INFO | job_scraper | Scraped 100 jobs from page 1
+2026-03-18 21:35:53,968 | INFO | job_scraper | Scraping completed. Total records collected: 100
+2026-03-18 21:35:54,006 | INFO | job_scraper | Scraping successful | raw=100 | valid=100 | unique=100
